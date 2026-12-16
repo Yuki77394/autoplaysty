@@ -111,7 +111,7 @@ async def in_help():
         InlineQueryResultArticle(
             title="💒 ᴡʜɪsᴘᴇʀ 💒",
             description=f"@SWAGGYMUSIC [USERNAME / ID] [ YOUR TEXT]",
-            input_message_content=InputTextMessageContent(f"**📍ᴜsᴀɢᴇ:**\n\n@ShubhuMusicBot (Target Username or ID) (Your Message).\n\n**Example:**\n@Shubhumusicbot @SheOwnsMaxim I love You 😘"),
+            input_message_content=InputTextMessageContent(f"**📍ᴜsᴀɢᴇ:**\n\n@CelestialXmusic_bot (Target Username or ID) (Your Message).\n\n**Example:**\n@CelestialXmusic_bot @SheOwnsMaxim I love You 😘"),
             thumb_url="https://files.catbox.moe/ynsu0c.jpg",
             reply_markup=switch_btn
         )

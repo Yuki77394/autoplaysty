@@ -19,16 +19,16 @@ Yumikoo_text = [
     "kya hai yaar, kaam batao.",
     "baar baar tag mat karo, gussa aa raha hai.",
     "@Swaggy_Rajput kahan ho aap? Dekho, ye kabse pareshan kiye ja raha hai.",
-    "haan Shubhu yahin hu, bolo kya hua?",
+    "Haan yhin hu, bolo kya huaa?",
 ]
 
 
 strict_txt = [
     "i can't restrict against my besties",
     "are you serious i am not restrict to my friends",
-    "fuck you bsdk k mai apne dosto ko kyu kru",
+    "arey pagal, apne dosto ko thodi restrict karungi!",
     "hey stupid admin ",
-    "ha ye phele krlo maar lo ek dusre ki gwaand",
+    "arey bhai, yahan kya Bigg Boss chal raha hai? 😂",
     "i can't hi is my closest friend",
     "i love him please don't restict this user try to usertand "
 ]
@@ -47,17 +47,17 @@ channel = ["channel"]
 
 
 # ========================================= #
-# SHUBHU RANDOM REPLY
+# CELESTIAL RANDOM REPLY
 # ALL USERS CAN USE THIS
 # ========================================= #
 
 @app.on_message(
-    filters.command(["hubhu"], prefixes=["S"]),
+    filters.command(["elestial"], prefixes=["C"]),
     group=0
 )
-async def shubhu_random_reply(_, message):
+async def celestial_random_reply(_, message):
     # Only respond to plain:
-    # Shubhu
+    # Celestial
     #
     # If arguments are present, allow the
     # admin-only moderation handler below
@@ -72,7 +72,7 @@ async def shubhu_random_reply(_, message):
 # ========================================= #
 
 @app.on_message(
-    filters.command(["hubhu"], prefixes=["S"]) & admin_filter,
+    filters.command(["elestial"], prefixes=["C"]) & admin_filter,
     group=1
 )
 async def restriction_app(_, message):
